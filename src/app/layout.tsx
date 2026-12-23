@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Commissioner } from "next/font/google";
+import "./globals.css";
 
 const comissioner = Commissioner({
-    subsets: ["latin"]
+    subsets: ["latin"],
+    variable: "--font-sans"
 });
 
 export const metadata: Metadata = {
@@ -12,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
     return (
-        <html lang="en" className={`${comissioner.className}`}>
+        <html lang="en" className={`${comissioner.variable}`}>
             <body>{children}</body>
         </html>
     );

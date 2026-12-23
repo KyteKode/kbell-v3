@@ -1,8 +1,9 @@
 export default function Home() {
-  return (
-    <div>
-      <main>
-      </main>
-    </div>
-  );
+    return (
+        <div>
+            <main>
+                <h1>Kyte Bell</h1>
+            </main>
+        </div>
+    );
 }
